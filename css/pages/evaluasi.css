@@ -1,0 +1,20 @@
+/* Halaman Evaluasi */
+.tahap {
+  list-style: none;
+  padding: 0;
+  margin: 6px 0 0;
+}
+.tahap li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 0;
+  border-top: 1px solid var(--line);
+}
+.tahap li > :last-child {
+  flex: none;
+}
+.tinggi .gambar {
+  max-width: 420px;
+}

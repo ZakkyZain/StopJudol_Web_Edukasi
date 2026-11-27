@@ -1,0 +1,13 @@
+/* Kartu tinggi: Kuis dan Evaluasi */
+.tinggi {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 480px;
+  padding: 28px 22px;
+}
+.tinggi .gambar {
+  width: 100%;
+  max-width: 260px;
+  margin: 0 auto 18px;
+}

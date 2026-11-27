@@ -1,0 +1,11 @@
+/* Halaman Cerita */
+.banner {
+  max-width: 420px;
+  margin: 0 auto 14px;
+}
+.story button {
+  display: block;
+  width: 100%;
+  text-align: left;
+  margin-top: 8px;
+}

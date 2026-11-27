@@ -1,0 +1,23 @@
+/* Kartu berita */
+.news {
+  display: grid;
+  grid-template-columns: 150px minmax(0, 1fr);
+  gap: 16px;
+  align-items: start;
+}
+.news .art {
+  margin: 0;
+}
+@media (max-width: 560px) {
+  .news {
+    grid-template-columns: 1fr;
+  }
+  .news .art {
+    max-width: 260px;
+  }
+}
+@media (min-width: 900px) {
+  .grid2 .news {
+    grid-template-columns: 150px minmax(0, 1fr);
+  }
+}

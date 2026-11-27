@@ -1,0 +1,33 @@
+/* Halaman Kuis */
+.langkah {
+  display: flex;
+  gap: 6px;
+}
+.langkah i {
+  flex: 1;
+  height: 8px;
+  border-radius: 9px;
+  background: var(--line);
+}
+.langkah i.isi {
+  background: var(--acc);
+}
+main[data-page='kuis'] .tinggi > p,
+main[data-page='kuis'] .tinggi h3 {
+  text-align: center;
+}
+main[data-page='kuis'] .tinggi h3 {
+  font-size: 1.35rem;
+  margin-bottom: 22px;
+}
+main[data-page='kuis'] .jawab button {
+  flex: 1;
+  padding: 16px;
+  font-size: 1.05rem;
+}
+.tengah {
+  text-align: center;
+}
+.tengah .row {
+  justify-content: center;
+}

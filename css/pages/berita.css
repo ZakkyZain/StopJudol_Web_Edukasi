@@ -1,0 +1,14 @@
+/* Halaman Berita */
+.stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 12px;
+  margin-bottom: 14px;
+}
+.stats .card {
+  margin: 0;
+}
+.stats b {
+  font: 800 1.6rem var(--disp);
+  color: var(--stop);
+}
