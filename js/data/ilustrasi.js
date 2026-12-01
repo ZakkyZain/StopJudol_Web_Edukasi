@@ -179,4 +179,46 @@ const KUIS_ART = [
       '<path d="M88 75l45-25v62L88 91z" fill="#e5483d" stroke="#16302f" stroke-width="4"/><path d="M100 95l8 26" stroke="#16302f" stroke-width="8"/><path d="M145 63l15-9M148 81h18M145 99l15 9" stroke="#16302f" stroke-width="5"/>' +
       '<rect x="172" y="50" width="52" height="62" rx="8" fill="#fff" stroke="#16302f" stroke-width="3"/><path d="M198 91c-27-17-9-35 0-21 9-14 27 4 0 21z" fill="#e5483d"/>',
   ),
+  // 7. hampir menang
+  svg(
+    'Tiga kotak permainan: dua simbol sama dan satu berbeda',
+    '#eee8f6',
+    [35, 95, 155]
+      .map(
+        (x) =>
+          `<rect x="${x}" y="35" width="50" height="70" rx="8" fill="#fff" stroke="#16302f" stroke-width="4"/>`,
+      )
+      .join('') +
+      '<circle cx="60" cy="70" r="15" fill="#6c5b9c"/><circle cx="120" cy="70" r="15" fill="#6c5b9c"/><path d="M180 52l17 31h-34z" fill="#d9822b"/>' +
+      teks(120, 130, 'nyaris sama...', 13, '#16302f'),
+  ),
+  // 8. meminjamkan rekening demi imbalan
+  svg(
+    'Kartu rekening berpindah di antara dua orang disertai koin imbalan',
+    '#e4eefb',
+    person(40, 65, '#2f6f9f') +
+      person(200, 65, '#d9822b') +
+      '<rect x="88" y="62" width="64" height="42" rx="6" fill="#0b6e62" stroke="#16302f" stroke-width="3"/><path d="M88 76h64" stroke="#16302f" stroke-width="7"/><path d="M98 92h27" stroke="#fff" stroke-width="5"/>' +
+      '<path d="M94 45h50M135 36l11 9-11 9M146 122H98M107 113l-11 9 11 9" stroke="#16302f" stroke-width="4" fill="none"/>' +
+      coin(165, 122),
+  ),
+  // 9. promosi disamarkan
+  svg(
+    'Koper kerja dan stik gim dengan tanda tanya',
+    '#fdf0d5',
+    '<path d="M48 55V42h38v13" stroke="#16302f" stroke-width="6" fill="none"/><rect x="25" y="55" width="84" height="62" rx="9" fill="#a8744c" stroke="#16302f" stroke-width="4"/><path d="M25 82h84" stroke="#16302f" stroke-width="4"/>' +
+      '<rect x="132" y="62" width="86" height="48" rx="24" fill="#2f6f9f" stroke="#16302f" stroke-width="4"/><path d="M151 86h22M162 75v22" stroke="#fff" stroke-width="6"/><circle cx="193" cy="79" r="5" fill="#ffd166"/><circle cx="203" cy="94" r="5" fill="#ffd166"/>' +
+      teks(121, 46, '?', 38, '#16302f'),
+  ),
+  // 10. mendampingi teman
+  svg(
+    'Dua orang sedang bercakap-cakap',
+    '#e5f3e9',
+    person(55, 88, '#0b6e62') +
+      person(185, 88, '#6c5b9c') +
+      '<path d="M62 12h50a10 10 0 0 1 10 10v20a10 10 0 0 1-10 10H88L72 66V52H62a10 10 0 0 1-10-10V22a10 10 0 0 1 10-10z" fill="#fff" stroke="#16302f" stroke-width="3"/>' +
+      '<path d="M130 24h50a10 10 0 0 1 10 10v18a10 10 0 0 1-10 10h-2v13l-18-13h-30a10 10 0 0 1-10-10V34a10 10 0 0 1 10-10z" fill="#fff" stroke="#16302f" stroke-width="3"/>' +
+      teks(87, 37, '...', 24, '#16302f') +
+      teks(155, 46, '...', 24, '#16302f'),
+  ),
 ];

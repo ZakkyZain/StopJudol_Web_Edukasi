@@ -137,6 +137,26 @@ const KUIS = [
     false,
     'Menyebarkan muatan perjudian berisiko pidana.',
   ],
+  [
+    'Hasil yang nyaris menang menandakan kemenangan akan segera datang.',
+    false,
+    'Hampir menang tetap berarti kalah. Itu bukan tanda bahwa putaran berikutnya akan menang.',
+  ],
+  [
+    'Meminjamkan rekening kepada orang lain demi imbalan dapat menyeret pemiliknya ke proses hukum.',
+    true,
+    'Transaksi tercatat atas nama pemilik rekening. Akibat hukumnya bergantung pada fakta tiap kasus.',
+  ],
+  [
+    'Promosi judi online bisa disamarkan sebagai gim atau tawaran kerja.',
+    true,
+    'Periksa intinya: apakah uang dipertaruhkan demi hasil yang tidak pasti, atau Anda diminta menyebarkan tautannya?',
+  ],
+  [
+    'Saat mendampingi teman, mendengarkan tanpa mempermalukannya lebih membantu.',
+    true,
+    'Mendengarkan membuka jalan untuk mencari bantuan. Tetap beri batas, misalnya tidak menalangi taruhan.',
+  ],
 ];
 // [pengirim, isi, modus?, penjelasan]. Semua nama dan pesan fiktif.
 const SIM = [
@@ -175,6 +195,30 @@ const SIM = [
     'Selamat! Saldo gratis 100rb. Untuk mencairkan, deposit dulu 50rb ke e-wallet atas nama pribadi.',
     true,
     '"Gratis" tetapi harus deposit ke rekening perorangan.',
+  ],
+  [
+    'Ibu',
+    'Nak, uang kos bulan ini sudah Ibu transfer. Jangan lupa makan, ya.',
+    false,
+    'Menyebut uang dan transfer, tetapi tidak meminta uang, data, atau klik tautan.',
+  ],
+  [
+    'Kenalan baru di grup',
+    'Mau 300rb tanpa kerja? Pinjamkan rekeningmu buat tampung dana game slot. Kirim kartu ATM dan PIN-nya ya.',
+    true,
+    'Imbalan untuk menyerahkan rekening, kartu, dan PIN. Rekening Anda bisa dipakai menampung dana judi.',
+  ],
+  [
+    'Info Layanan Bank',
+    'Pengingat: jangan berikan OTP, PIN, atau kata sandi kepada siapa pun, termasuk yang mengaku petugas bank.',
+    false,
+    'Tidak meminta apa pun dan justru mengingatkan untuk menjaga data. Bila ragu soal pengirim, hubungi bank lewat kanal resmi.',
+  ],
+  [
+    'Tim "Pemulihan Dana"',
+    'Kalah main slot? Uang Anda bisa kami tarik kembali. Transfer biaya admin 250rb dulu, lalu kirim kode OTP.',
+    true,
+    'Penipuan lanjutan yang menyasar pemain yang kalah: meminta biaya di muka dan OTP.',
   ],
 ];
 // Cerita bercabang: tiap simpul = [narasi, [pilihan, tujuan]...]. Tujuan berawalan "x" adalah akhir cerita.
