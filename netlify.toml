@@ -1,0 +1,8 @@
+[build]
+  command = "node scripts/gen-config.js"
+  publish = "."
+
+# URL dan anon key Supabase memang publik (dilindungi RLS). Tanpa ini, pemindai rahasia
+# Netlify menggagalkan build karena nilainya muncul di file hasil deploy.
+[build.environment]
+  SECRETS_SCAN_OMIT_KEYS = "SUPABASE_URL,SUPABASE_ANON_KEY"

@@ -34,9 +34,10 @@ VIEW.evaluasi = function () {
         ? g.toFixed(2) + ' (menurun)'
         : g.toFixed(2) + ' (' + (g >= 0.7 ? 'tinggi' : g >= 0.3 ? 'sedang' : 'rendah') + ')';
   app.innerHTML = `<h2>Hasil evaluasi</h2><div class="card"><div class="row" style="gap:32px"><div>Awal<div class="big">${a}</div></div><div>Akhir<div class="big">${b}</div></div></div><p><b>${level(b)}</b>. Perubahan ${b - a > 0 ? '+' : ''}${b - a} poin. N-gain: ${kat}.</p><p class="mut">Simulasi: ${S.sim}. Kuis: ${S.kuis}.</p><div class="tbl"><table><tr><th>Aspek</th><th>Awal</th><th>Akhir</th></tr>${DIM.map((x, i) => `<tr><td>${x}</td><td>${va[i]}%</td><td>${vb[i]}%</td></tr>`).join('')}</table></div></div><h3>Pembahasan</h3>${TES.map((t, i) => `<div class="card"><p><b>${i + 1}. ${t[1]}</b></p>${S.post[i] !== t[3] ? `<div class="opt wrong">Jawaban Anda: ${t[2][S.post[i]]}</div>` : ''}<div class="opt right">Jawaban tepat: ${t[2][t[3]]}</div></div>`).join('')}<button class="alt" id="reset">Hapus hasil dan mulai ulang</button>`;
-  $('#reset').onclick = () => {
+  $('#reset').onclick = async () => {
     S = { pre: null, post: null, read: [], sim: null, kuis: null, cerita: null };
     save();
+    await pushRemote(); // tunggu database selesai sebelum pindah halaman
     location.href = 'index.html';
   };
 };

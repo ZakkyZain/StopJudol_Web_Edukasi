@@ -8,13 +8,14 @@ const save = () => {
   try {
     localStorage.setItem(KEY, JSON.stringify(S));
   } catch (e) {}
+  if (window.pushRemote) pushRemote(); // sinkron ke Supabase (js/supabase.js)
   drawNav();
 };
 const $ = (s) => document.querySelector(s),
   app = $('#app');
 const done = () => ({
   asesmen: !!S.pre,
-  materi: S.read.length === MATERI.length,
+  materi: MATERI.length > 0 && S.read.length === MATERI.length,
   simulasi: S.sim !== null,
   cerita: S.cerita !== null,
   kuis: S.kuis !== null,
@@ -56,7 +57,18 @@ function drawNav() {
 
 // Tiap file di js/pages/ mengisi VIEW untuk halamannya, lalu memanggil render()
 const VIEW = {};
-function render() {
+async function render() {
+  drawNav();
+  app.innerHTML = '<p class="mut" aria-live="polite">Memuat data…</p>';
+  try {
+    await siap; // dari js/supabase.js
+  } catch (e) {
+    app.innerHTML =
+      '<h2>Data tidak dapat dimuat</h2><div class="card"><p>Periksa koneksi internet dan isi <code>js/config.js</code>.</p><p class="mut" id="galat"></p><button id="coba">Coba lagi</button></div>';
+    $('#galat').textContent = e.message || String(e);
+    $('#coba').onclick = () => location.reload();
+    return;
+  }
   drawNav();
   VIEW[route()]();
   scrollTo(0, 0);
