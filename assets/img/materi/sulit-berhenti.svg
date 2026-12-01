@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" width="480" height="300" font-family="Arial, Helvetica, sans-serif">
+<rect width="480" height="300" fill="#eaf1ee"/>
+<text x="24" y="38" font-size="22" font-weight="700" fill="#12211f" text-anchor="start">Lingkaran yang membuat bertahan</text>
+<rect x="164" y="65" width="152" height="54" rx="8" fill="#ffffff" stroke="#12211f" stroke-width="2.5"/><text x="240" y="88" font-size="16" font-weight="700" fill="#12211f" text-anchor="middle">Pasang</text><text x="240" y="109" font-size="16" font-weight="700" fill="#12211f" text-anchor="middle">taruhan</text>
+<rect x="302" y="142" width="152" height="54" rx="8" fill="#f2b705" stroke="#12211f" stroke-width="2.5"/><text x="378" y="165" font-size="16" font-weight="700" fill="#12211f" text-anchor="middle">"Hampir</text><text x="378" y="186" font-size="16" font-weight="700" fill="#12211f" text-anchor="middle">menang!"</text>
+<rect x="164" y="219" width="152" height="54" rx="8" fill="#c32f27" stroke="#12211f" stroke-width="2.5"/><text x="240" y="242" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">Tetap</text><text x="240" y="263" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">kalah</text>
+<rect x="26" y="142" width="152" height="54" rx="8" fill="#ffffff" stroke="#12211f" stroke-width="2.5"/><text x="102" y="165" font-size="16" font-weight="700" fill="#12211f" text-anchor="middle">Ingin balas</text><text x="102" y="186" font-size="16" font-weight="700" fill="#12211f" text-anchor="middle">kekalahan</text>
+<path d="M324 94Q372 99 378 134" fill="none" stroke="#12211f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M369 126l9 10 7-12" fill="none" stroke="#12211f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M378 204Q372 241 324 246" fill="none" stroke="#12211f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M335 238l-12 8 13 7" fill="none" stroke="#12211f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M156 246Q108 241 102 204" fill="none" stroke="#12211f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M95 216l7-13 9 11" fill="none" stroke="#12211f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M102 134Q108 99 156 94" fill="none" stroke="#12211f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M145 87l12 7-13 8" fill="none" stroke="#12211f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="240" y="163" font-size="17" font-weight="700" fill="#0b6e62" text-anchor="middle">Putus dengan</text>
+<text x="240" y="185" font-size="17" font-weight="700" fill="#0b6e62" text-anchor="middle">cari dukungan</text>
+</svg>

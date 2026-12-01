@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" width="480" height="300" font-family="Arial, Helvetica, sans-serif">
+<rect width="480" height="300" fill="#eaf1ee"/>
+<text x="24" y="38" font-size="22" font-weight="700" fill="#12211f" text-anchor="start">Satu pesan, empat tanda bahaya</text>
+<rect x="24" y="62" width="232" height="218" rx="14" fill="#ffffff" stroke="#12211f" stroke-width="2.5"/>
+<circle cx="52" cy="90" r="14" fill="#51635f"/>
+<text x="76" y="88" font-size="15" font-weight="700" fill="#12211f" text-anchor="start">Admin Rina</text>
+<text x="76" y="105" font-size="15" font-weight="400" fill="#51635f" text-anchor="start">nomor tidak dikenal</text>
+<rect x="38" y="122" width="204" height="30" rx="6" fill="#fbe3df" stroke="none" stroke-width="0"/>
+<text x="48" y="143" font-size="17" font-weight="700" fill="#12211f" text-anchor="start">PASTI MENANG!</text>
+<path d="M242 137H292" fill="none" stroke="#c32f27" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 5"/>
+<circle cx="305" cy="137" r="12" fill="#c32f27"/>
+<text x="305" y="143" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<text x="325" y="143" font-size="17" font-weight="700" fill="#12211f" text-anchor="start">Janji pasti</text>
+<rect x="38" y="160" width="204" height="30" rx="6" fill="#fbe3df" stroke="none" stroke-width="0"/>
+<text x="48" y="181" font-size="17" font-weight="400" fill="#12211f" text-anchor="start">Bonus deposit 100%</text>
+<path d="M242 175H292" fill="none" stroke="#c32f27" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 5"/>
+<circle cx="305" cy="175" r="12" fill="#c32f27"/>
+<text x="305" y="181" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<text x="325" y="181" font-size="17" font-weight="700" fill="#12211f" text-anchor="start">Umpan bonus</text>
+<rect x="38" y="198" width="204" height="30" rx="6" fill="#fbe3df" stroke="none" stroke-width="0"/>
+<text x="48" y="219" font-size="17" font-weight="400" fill="#12211f" text-anchor="start">Khusus hari ini</text>
+<path d="M242 213H292" fill="none" stroke="#c32f27" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 5"/>
+<circle cx="305" cy="213" r="12" fill="#c32f27"/>
+<text x="305" y="219" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<text x="325" y="219" font-size="17" font-weight="700" fill="#12211f" text-anchor="start">Desakan waktu</text>
+<rect x="38" y="236" width="204" height="30" rx="6" fill="#fbe3df" stroke="none" stroke-width="0"/>
+<text x="48" y="257" font-size="17" font-weight="400" fill="#12211f" text-anchor="start">link.contoh/gacor</text>
+<path d="M242 251H292" fill="none" stroke="#c32f27" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 5"/>
+<circle cx="305" cy="251" r="12" fill="#c32f27"/>
+<text x="305" y="257" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+<text x="325" y="257" font-size="17" font-weight="700" fill="#12211f" text-anchor="start">Tautan samaran</text>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" width="480" height="300" font-family="Arial, Helvetica, sans-serif">
+<rect width="480" height="300" fill="#eaf1ee"/>
+<text x="24" y="38" font-size="22" font-weight="700" fill="#12211f" text-anchor="start">Tiap peran ada aturannya</text>
+<rect x="24" y="76" width="432" height="56" rx="6" fill="#ffffff" stroke="#12211f" stroke-width="2.5"/>
+<rect x="24" y="76" width="10" height="56" rx="3" fill="#0b6e62" stroke="none" stroke-width="0"/>
+<text x="50" y="100" font-size="17" font-weight="700" fill="#12211f" text-anchor="start">Menawarkan atau</text>
+<text x="50" y="121" font-size="17" font-weight="700" fill="#12211f" text-anchor="start">menyelenggarakan judi</text>
+<rect x="320" y="83" width="126" height="42" rx="4" fill="#12211f" stroke="none" stroke-width="0"/>
+<text x="383" y="100" font-size="15" font-weight="400" fill="#b9ccc6" text-anchor="middle">KUHP</text>
+<text x="383" y="118" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">Pasal 426</text>
+<rect x="24" y="142" width="432" height="56" rx="6" fill="#ffffff" stroke="#12211f" stroke-width="2.5"/>
+<rect x="24" y="142" width="10" height="56" rx="3" fill="#0b6e62" stroke="none" stroke-width="0"/>
+<text x="50" y="166" font-size="17" font-weight="700" fill="#12211f" text-anchor="start">Ikut bermain</text>
+<text x="50" y="187" font-size="17" font-weight="700" fill="#12211f" text-anchor="start">judi</text>
+<rect x="320" y="149" width="126" height="42" rx="4" fill="#12211f" stroke="none" stroke-width="0"/>
+<text x="383" y="166" font-size="15" font-weight="400" fill="#b9ccc6" text-anchor="middle">KUHP</text>
+<text x="383" y="184" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">Pasal 427</text>
+<rect x="24" y="208" width="432" height="56" rx="6" fill="#ffffff" stroke="#12211f" stroke-width="2.5"/>
+<rect x="24" y="208" width="10" height="56" rx="3" fill="#0b6e62" stroke="none" stroke-width="0"/>
+<text x="50" y="232" font-size="17" font-weight="700" fill="#12211f" text-anchor="start">Menyebarkan muatan</text>
+<text x="50" y="253" font-size="17" font-weight="700" fill="#12211f" text-anchor="start">judi secara elektronik</text>
+<rect x="320" y="215" width="126" height="42" rx="4" fill="#12211f" stroke="none" stroke-width="0"/>
+<text x="383" y="232" font-size="15" font-weight="400" fill="#b9ccc6" text-anchor="middle">UU ITE</text>
+<text x="383" y="250" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">27 ayat (2)</text>
+<text x="24" y="288" font-size="15" font-weight="400" fill="#51635f" text-anchor="start">Ringkasan saja. Cek naskah resmi terbaru.</text>
+</svg>

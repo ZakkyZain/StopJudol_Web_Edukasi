@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" width="480" height="300" font-family="Arial, Helvetica, sans-serif">
+<rect width="480" height="300" fill="#eaf1ee"/>
+<text x="24" y="38" font-size="22" font-weight="700" fill="#12211f" text-anchor="start">Mulai dari yang Anda lihat, bukan label</text>
+<text x="24" y="74" font-size="14" font-weight="700" fill="#0b6e62" text-anchor="start">Dina</text>
+<path d="M36 82h300a12 12 0 0 1 12 12v46a12 12 0 0 1-12 12H48l-24 14V94a12 12 0 0 1 12-12z" fill="#0b6e62" stroke="#0b6e62" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="42" y="110" font-size="17" font-weight="400" fill="#ffffff" text-anchor="start">Aku lihat belakangan kamu sering</text>
+<text x="42" y="135" font-size="17" font-weight="400" fill="#ffffff" text-anchor="start">gelisah soal uang. Mau cerita?</text>
+<text x="456" y="166" font-size="15" font-weight="700" fill="#51635f" text-anchor="end">Bayu</text>
+<path d="M236 174h208a12 12 0 0 1 12 12v44l-24-14H236a12 12 0 0 1-12-12v-18a12 12 0 0 1 12-12z" fill="#ffffff" stroke="#12211f" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="242" y="201" font-size="17" font-weight="400" fill="#12211f" text-anchor="start">Aku malu...</text>
+<text x="24" y="230" font-size="14" font-weight="700" fill="#0b6e62" text-anchor="start">Dina</text>
+<rect x="24" y="238" width="332" height="42" rx="12" fill="#0b6e62" stroke="none" stroke-width="0"/>
+<text x="42" y="265" font-size="17" font-weight="400" fill="#ffffff" text-anchor="start">Kita pikirkan satu langkah dulu.</text>
+</svg>

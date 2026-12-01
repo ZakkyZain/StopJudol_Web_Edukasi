@@ -1,83 +1,45 @@
 /* Animasi (semua halaman). Hapus file ini dan js/komponen/animasi.js untuk mematikannya. */
+/* Agar ringan di HP, yang dianimasikan hanya posisi, ukuran skala, dan transparansi. */
 /* Hanya berjalan bila perangkat tidak meminta "kurangi gerak". */
 @media (prefers-reduced-motion: no-preference) {
-  /* batang progres dan skor terisi dari nol */
-  .bar i {
-    animation: isi 0.9s ease-out backwards;
+  /* batang progres terisi dari kiri */
+  /* hanya di isi halaman; navbar tidak dianimasikan ulang tiap pindah halaman */
+  main .bar i {
+    transform-origin: left;
+    animation: isi 0.6s ease-out backwards;
   }
   .langkah i.isi {
-    animation: muncul 0.5s ease-out backwards;
+    animation: muncul 0.3s ease-out backwards;
   }
 
-  /* gambar utama Beranda melayang dua kali, tombolnya berdenyut dua kali */
-  .hero .art {
-    animation: melayang 2.2s ease-in-out 0.5s 2;
-  }
-  .hero .btn {
-    animation: denyut 1.4s ease-out 1s 2;
-  }
-
-  /* tombol terangkat saat disorot dan tertekan saat diklik */
-  button,
-  .btn {
-    transition:
-      translate 0.15s,
-      box-shadow 0.15s;
-  }
-  button:not(:disabled):hover,
-  .btn:hover {
-    translate: 0 -2px;
-    box-shadow: 0 6px 14px rgb(0 0 0 / 0.18);
-  }
+  /* tombol tertekan saat disentuh atau diklik */
   button:not(:disabled):active,
   .btn:active {
-    translate: 0 0;
-    box-shadow: none;
-  }
-
-  /* kartu menu dan pilihan jawaban */
-  .tiles .art {
-    transition: scale 0.35s;
-  }
-  .tiles a:hover .art {
-    scale: 1.06;
-  }
-  label.opt {
-    transition:
-      translate 0.15s,
-      border-color 0.15s;
-  }
-  label.opt:hover {
-    translate: 4px 0;
-    border-color: var(--acc);
+    scale: 0.97;
   }
 
   /* umpan balik: jawaban tepat membal, jawaban keliru bergoyang */
   .fb.y {
-    animation: membal 0.45s ease-out;
+    animation: membal 0.3s ease-out;
   }
   .fb.n {
-    animation: goyang 0.45s ease-in-out;
+    animation: goyang 0.3s ease-in-out;
   }
 
-  /* lencana, tanda centang, dan isi materi yang dibuka */
-  .badge.on,
-  .cek {
-    animation: membal 0.5s ease-out 0.3s backwards;
-  }
+  /* isi materi yang dibuka */
   details[open] > :not(summary) {
-    animation: muncul 0.4s ease-out;
+    animation: muncul 0.25s ease-out;
   }
 
   @keyframes isi {
     from {
-      width: 0;
+      transform: scaleX(0);
     }
   }
   @keyframes muncul {
     from {
       opacity: 0;
-      translate: 0 8px;
+      translate: 0 6px;
     }
   }
   @keyframes melayang {
@@ -85,31 +47,48 @@
       translate: 0 -10px;
     }
   }
-  @keyframes denyut {
-    from {
-      box-shadow: 0 0 0 0 rgb(255 209 102 / 0.7);
-    }
-    to {
-      box-shadow: 0 0 0 14px rgb(255 209 102 / 0);
-    }
-  }
   @keyframes membal {
     from {
       opacity: 0;
-      scale: 0.85;
+      scale: 0.92;
     }
     60% {
-      scale: 1.04;
+      scale: 1.02;
     }
   }
   @keyframes goyang {
-    20%,
-    60% {
-      translate: -7px 0;
+    25% {
+      translate: -6px 0;
     }
-    40%,
-    80% {
-      translate: 7px 0;
+    75% {
+      translate: 6px 0;
     }
+  }
+}
+
+/* Tambahan khusus perangkat dengan kursor (laptop dan komputer), tidak dijalankan di HP */
+@media (prefers-reduced-motion: no-preference) and (hover: hover) and (pointer: fine) {
+  /* gambar utama Beranda melayang dua kali */
+  .hero .art {
+    animation: melayang 2.2s ease-in-out 0.5s 2;
+  }
+  button,
+  .btn,
+  label.opt {
+    transition: translate 0.15s;
+  }
+  button:not(:disabled):hover,
+  .btn:hover {
+    translate: 0 -2px;
+  }
+  label.opt:hover {
+    translate: 4px 0;
+    border-color: var(--acc);
+  }
+  .tiles .art {
+    transition: scale 0.3s;
+  }
+  .tiles a:hover .art {
+    scale: 1.05;
   }
 }

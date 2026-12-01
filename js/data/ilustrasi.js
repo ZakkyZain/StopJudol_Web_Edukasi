@@ -10,64 +10,45 @@ const phone = (x, y, inner) =>
   `<rect x="${x}" y="${y}" width="70" height="116" rx="10" fill="#16302f"/><rect x="${x + 5}" y="${y + 10}" width="60" height="94" rx="4" fill="#f4faf8"/>${inner}`;
 const warn = (x, y) =>
   `<path d="M${x} ${y}l26 45h-52z" fill="#e5483d"/><path d="M${x} ${y + 15}v15M${x} ${y + 36}v3" stroke="#fff" stroke-width="5"/>`;
+// Gambar materi berupa file di assets/img/materi/ (urutannya sejajar dengan MATERI)
+const gambarMateri = ([file, ket]) =>
+  `<img class="art" src="assets/img/materi/${file}.svg" alt="${ket}" width="480" height="300">`;
 const ART = {
   materi: [
-    svg(
-      'Timbangan yang lebih berat ke pihak penyelenggara',
-      '#e4eefb',
-      '<path d="M120 30v100M85 132h70" stroke="#16302f" stroke-width="7"/><path d="M45 38L195 76" stroke="#16302f" stroke-width="6"/><path d="M25 80h40M45 38L25 80M45 38l20 42M175 120h40M195 76l-20 44M195 76l20 44" stroke="#16302f" stroke-width="3" fill="none"/>' +
-        coin(45, 69) +
-        coin(186, 108) +
-        coin(204, 108) +
-        coin(195, 93),
-    ),
-    svg(
-      'Kail pancing dengan umpan koin di depan ponsel',
-      '#fdf0d5',
-      phone(30, 22, '<path d="M45 55h40M45 70h40M45 85h25" stroke="#9bb5b0" stroke-width="6"/>') +
-        '<path d="M175 0v82q0 24-22 24-20 0-20-20l10 8" stroke="#16302f" stroke-width="5" fill="none"/>' +
-        coin(175, 54),
-    ),
-    svg(
-      'Seseorang termenung di samping dompet kosong',
-      '#eee8f6',
-      person(75, 60, '#6c5b9c') +
-        '<rect x="135" y="78" width="74" height="48" rx="7" fill="#7a4e2d"/><rect x="175" y="92" width="40" height="20" rx="5" fill="#a5714a"/><path d="M95 32q8-20 22-8t28-6" stroke="#16302f" stroke-width="3" fill="none" stroke-dasharray="5 5"/>',
-    ),
-    svg(
-      'Palu hakim',
-      '#f6e9e2',
-      '<g transform="rotate(-32 115 70)"><rect x="75" y="38" width="80" height="34" rx="6" fill="#8a5a36"/><rect x="108" y="72" width="14" height="66" rx="5" fill="#a8744c"/></g><rect x="135" y="116" width="76" height="16" rx="4" fill="#16302f"/>',
-    ),
-    svg(
-      'Perisai bercentang melindungi dua orang',
-      '#e5f3e9',
-      person(48, 75, '#0b6e62') +
-        person(192, 75, '#d9822b') +
-        '<path d="M120 22l42 15v37q-4 36-42 56-38-20-42-56V37z" fill="#1d7a3a"/><path d="M101 74l14 14 27-30" stroke="#fff" stroke-width="9" fill="none"/>',
-    ),
-  ],
+    [
+      'rugi',
+      'Contoh rata-rata: saldo Rp100 ribu dengan pengembalian 90 persen yang diputar ulang menjadi Rp90 ribu, Rp81 ribu, lalu Rp72,9 ribu',
+    ],
+    [
+      'modus',
+      'Satu pesan promosi dengan empat tanda bahaya: janji pasti, umpan bonus, desakan waktu, dan tautan samaran',
+    ],
+    [
+      'dampak',
+      'Deretan domino roboh: dampak keuangan, psikologis, sosial, serta studi dan kerja saling berkaitan',
+    ],
+    [
+      'hukum',
+      'Ringkasan aturan: menawarkan atau menyelenggarakan judi KUHP Pasal 426, ikut bermain KUHP Pasal 427, menyebarkan muatan judi secara elektronik UU ITE Pasal 27 ayat 2. Cek naskah resmi terbaru',
+    ],
+    [
+      'lindungi',
+      'Empat pelindung: blokir akun promosi, laporkan situsnya, rahasiakan OTP dan PIN, punya teman cerita',
+    ],
+    [
+      'sulit-berhenti',
+      'Lingkaran pasang taruhan, merasa hampir menang, tetap kalah, lalu ingin balas kekalahan. Diputus dengan mencari dukungan',
+    ],
+    [
+      'rekening',
+      'Rekening, KTP, dan kode OTP: jangan dipinjamkan, dikirim untuk hal tidak jelas, atau dibacakan ke siapa pun',
+    ],
+    [
+      'mendampingi',
+      'Contoh percakapan: Dina menyampaikan yang ia lihat, Bayu mengaku malu, Dina mengajak memikirkan satu langkah dulu',
+    ],
+  ].map(gambarMateri),
 };
-ART.materi.push(
-  svg(
-    'Lingkaran panah yang mengurung seseorang',
-    '#eee8f6',
-    person(120, 62, '#6c5b9c') +
-      '<path d="M63 75a57 57 0 0 1 100-37M177 75a57 57 0 0 1-100 37" stroke="#16302f" stroke-width="7" fill="none"/><path d="M152 42h22V20zM88 108H66v22z" fill="#16302f"/>',
-  ),
-  svg(
-    'Kartu bank dilindungi gembok',
-    '#e4eefb',
-    '<rect x="35" y="45" width="120" height="76" rx="10" fill="#2f6f9f"/><path d="M35 67h120" stroke="#16302f" stroke-width="13"/><path d="M52 100h45" stroke="#fff" stroke-width="7"/><path d="M164 80V65a17 17 0 0 1 34 0v15" stroke="#16302f" stroke-width="8" fill="none"/><rect x="154" y="78" width="54" height="43" rx="7" fill="#e5483d"/>',
-  ),
-  svg(
-    'Dua orang berbincang dengan balon percakapan',
-    '#e5f3e9',
-    person(62, 75, '#0b6e62') +
-      person(178, 75, '#d9822b') +
-      '<path d="M72 18h96v38h-37l-14 14v-14H72z" fill="#fff" stroke="#16302f" stroke-width="4"/><path d="M92 37h56" stroke="#1d7a3a" stroke-width="6" stroke-dasharray="10 8"/>',
-  ),
-);
 // Thumbnail orisinal per berita (urutan sama dengan BERITA)
 const teks = (x, y, t, n, c) =>
   `<text x="${x}" y="${y}" text-anchor="middle" font-size="${n}" font-weight="800" fill="${c}">${t}</text>`;

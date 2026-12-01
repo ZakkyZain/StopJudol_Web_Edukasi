@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" width="480" height="300" font-family="Arial, Helvetica, sans-serif">
+<rect width="480" height="300" fill="#eaf1ee"/>
+<text x="24" y="38" font-size="22" font-weight="700" fill="#12211f" text-anchor="start">Rp100 ribu yang diputar terus</text>
+<text x="24" y="62" font-size="15" font-weight="400" fill="#51635f" text-anchor="start">Rata-rata, bila kembali 90% dan seluruh saldo dipasang lagi</text>
+<path d="M24 109H456" fill="none" stroke="#51635f" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 6"/>
+<rect x="44" y="109.0" width="68" height="145.0" rx="5" fill="#f2b705" stroke="#12211f" stroke-width="2.5"/>
+<path d="M47 122.0h62" fill="none" stroke="#12211f" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.45"/>
+<path d="M47 135.0h62" fill="none" stroke="#12211f" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.45"/>
+<path d="M47 148.0h62" fill="none" stroke="#12211f" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.45"/>
+<path d="M47 161.0h62" fill="none" stroke="#12211f" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.45"/>
+<path d="M47 174.0h62" fill="none" stroke="#12211f" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.45"/>
+<path d="M47 187.0h62" fill="none" stroke="#12211f" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.45"/>
+<path d="M47 200.0h62" fill="none" stroke="#12211f" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.45"/>
+<path d="M47 213.0h62" fill="none" stroke="#12211f" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.45"/>
+<path d="M47 226.0h62" fill="none" stroke="#12211f" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.45"/>
+<path d="M47 239.0h62" fill="none" stroke="#12211f" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.45"/>
+<text x="78" y="101" font-size="17" font-weight="700" fill="#12211f" text-anchor="middle">Rp100 rb</text>
+<text x="78" y="280" font-size="15" font-weight="400" fill="#51635f" text-anchor="middle">Awal</text>
+<rect x="152" y="109" width="68" height="14.5" rx="3" fill="none" stroke="#c32f27" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="152" y="123.5" width="68" height="130.5" rx="5" fill="#f2b705" stroke="#12211f" stroke-width="2.5"/>
+<path d="M155 136.5h62" fill="none" stroke="#12211f" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.45"/>
+<path d="M155 149.5h62" fill="none" stroke="#12211f" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.45"/>
+<path d="M155 162.5h62" fill="none" stroke="#12211f" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.45"/>
+<path d="M155 175.5h62" fill="none" stroke="#12211f" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.45"/>
+<path d="M155 188.5h62" fill="none" stroke="#12211f" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.45"/>
+<path d="M155 201.5h62" fill="none" stroke="#12211f" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.45"/>
+<path d="M155 214.5h62" fill="none" stroke="#12211f" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.45"/>
+<path d="M155 227.5h62" fill="none" stroke="#12211f" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.45"/>
+<path d="M155 240.5h62" fill="none" stroke="#12211f" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.45"/>
+<text x="186" y="101" font-size="17" font-weight="700" fill="#12211f" text-anchor="middle">Rp90 rb</text>
+<text x="186" y="280" font-size="15" font-weight="400" fill="#51635f" text-anchor="middle">Putar ke-1</text>
+<rect x="260" y="109" width="68" height="27.6" rx="3" fill="none" stroke="#c32f27" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="260" y="136.6" width="68" height="117.5" rx="5" fill="#f2b705" stroke="#12211f" stroke-width="2.5"/>
+<path d="M263 149.6h62" fill="none" stroke="#12211f" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.45"/>
+<path d="M263 162.6h62" fill="none" stroke="#12211f" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.45"/>
+<path d="M263 175.6h62" fill="none" stroke="#12211f" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.45"/>
+<path d="M263 188.6h62" fill="none" stroke="#12211f" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.45"/>
+<path d="M263 201.6h62" fill="none" stroke="#12211f" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.45"/>
+<path d="M263 214.6h62" fill="none" stroke="#12211f" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.45"/>
+<path d="M263 227.6h62" fill="none" stroke="#12211f" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.45"/>
+<path d="M263 240.6h62" fill="none" stroke="#12211f" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.45"/>
+<text x="294" y="101" font-size="17" font-weight="700" fill="#12211f" text-anchor="middle">Rp81 rb</text>
+<text x="294" y="280" font-size="15" font-weight="400" fill="#51635f" text-anchor="middle">Putar ke-2</text>
+<rect x="368" y="109" width="68" height="39.3" rx="3" fill="none" stroke="#c32f27" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="368" y="148.3" width="68" height="105.7" rx="5" fill="#f2b705" stroke="#12211f" stroke-width="2.5"/>
+<path d="M371 161.3h62" fill="none" stroke="#12211f" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.45"/>
+<path d="M371 174.3h62" fill="none" stroke="#12211f" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.45"/>
+<path d="M371 187.3h62" fill="none" stroke="#12211f" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.45"/>
+<path d="M371 200.3h62" fill="none" stroke="#12211f" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.45"/>
+<path d="M371 213.3h62" fill="none" stroke="#12211f" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.45"/>
+<path d="M371 226.3h62" fill="none" stroke="#12211f" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.45"/>
+<path d="M371 239.3h62" fill="none" stroke="#12211f" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.45"/>
+<text x="402" y="101" font-size="17" font-weight="700" fill="#12211f" text-anchor="middle">Rp72,9 rb</text>
+<text x="402" y="280" font-size="15" font-weight="400" fill="#51635f" text-anchor="middle">Putar ke-3</text>
+<path d="M20 255H460" fill="none" stroke="#12211f" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

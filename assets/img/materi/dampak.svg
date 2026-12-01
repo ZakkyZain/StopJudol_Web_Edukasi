@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" width="480" height="300" font-family="Arial, Helvetica, sans-serif">
+<rect width="480" height="300" fill="#eaf1ee"/>
+<text x="24" y="38" font-size="22" font-weight="700" fill="#12211f" text-anchor="start">Satu masalah menjatuhkan yang lain</text>
+<text x="24" y="62" font-size="15" font-weight="400" fill="#51635f" text-anchor="start">Dampaknya jarang berhenti di soal uang</text>
+<g transform="rotate(66 98 218)"><rect x="62" y="78" width="36" height="140" rx="5" fill="#c32f27" stroke="#12211f" stroke-width="2.5"/><path d="M68 148h24" fill="none" stroke="#12211f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="80" cy="100" r="4.5" fill="#12211f"/></g>
+<text x="78" y="245" font-size="16" font-weight="700" fill="#12211f" text-anchor="middle">Keuangan</text>
+<text x="78" y="266" font-size="15" font-weight="400" fill="#51635f" text-anchor="middle">tabungan habis,</text>
+<text x="78" y="284" font-size="15" font-weight="400" fill="#51635f" text-anchor="middle">berutang</text>
+<g transform="rotate(55 206 218)"><rect x="170" y="78" width="36" height="140" rx="5" fill="#d9644c" stroke="#12211f" stroke-width="2.5"/><path d="M176 148h24" fill="none" stroke="#12211f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="188" cy="100" r="4.5" fill="#12211f"/><circle cx="188" cy="122" r="4.5" fill="#12211f"/></g>
+<text x="186" y="245" font-size="16" font-weight="700" fill="#12211f" text-anchor="middle">Psikologis</text>
+<text x="186" y="266" font-size="15" font-weight="400" fill="#51635f" text-anchor="middle">cemas, susah</text>
+<text x="186" y="284" font-size="15" font-weight="400" fill="#51635f" text-anchor="middle">tidur</text>
+<g transform="rotate(32 314 218)"><rect x="278" y="78" width="36" height="140" rx="5" fill="#f2b705" stroke="#12211f" stroke-width="2.5"/><path d="M284 148h24" fill="none" stroke="#12211f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="296" cy="100" r="4.5" fill="#12211f"/><circle cx="296" cy="122" r="4.5" fill="#12211f"/><circle cx="296" cy="174" r="4.5" fill="#12211f"/></g>
+<text x="294" y="245" font-size="16" font-weight="700" fill="#12211f" text-anchor="middle">Sosial</text>
+<text x="294" y="266" font-size="15" font-weight="400" fill="#51635f" text-anchor="middle">berbohong,</text>
+<text x="294" y="284" font-size="15" font-weight="400" fill="#51635f" text-anchor="middle">konflik</text>
+<g transform="rotate(0 422 218)"><rect x="386" y="78" width="36" height="140" rx="5" fill="#ffffff" stroke="#12211f" stroke-width="2.5"/><path d="M392 148h24" fill="none" stroke="#12211f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="404" cy="100" r="4.5" fill="#12211f"/><circle cx="404" cy="122" r="4.5" fill="#12211f"/><circle cx="404" cy="174" r="4.5" fill="#12211f"/><circle cx="404" cy="196" r="4.5" fill="#12211f"/></g>
+<text x="402" y="245" font-size="16" font-weight="700" fill="#12211f" text-anchor="middle">Studi &amp; kerja</text>
+<text x="402" y="266" font-size="15" font-weight="400" fill="#51635f" text-anchor="middle">konsentrasi</text>
+<text x="402" y="284" font-size="15" font-weight="400" fill="#51635f" text-anchor="middle">turun</text>
+<path d="M24 220H456" fill="none" stroke="#12211f" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
