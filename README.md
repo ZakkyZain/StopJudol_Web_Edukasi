@@ -118,5 +118,8 @@ Prasyarat: akun Supabase gratis dan Node.js (hanya untuk menjalankan server loka
 - Lapor rekening mencurigakan: https://cekrekening.id
 
 ## Pembuat
+Zakky Zain Alfi Syahri	24051214209
+Naila Arvisco Setyawan	24051214155
+Erico dhandy setiawan	24051214181
+Arvy Revaldy S T	24051214227
 
-Proyek mata kuliah. Isi nama, NIM, kampus, dan mata kuliah di sini.
